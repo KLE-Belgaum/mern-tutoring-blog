@@ -1,0 +1,21 @@
+{
+  "slug": "client-server-architecture",
+  "title": "Client-server architecture: how the web talks",
+  "description": "Follow a request from your browser to the server and back. Understand the two sides of every web application, then connect them yourself.",
+  "category": "Fundamentals",
+  "day": 1,
+  "tags": ["architecture", "HTTP", "MERN", "React", "Node.js", "Express", "MongoDB"],
+  "author": { "name": "Stacknotes Team", "role": "The starter chapter" },
+  "publishedAt": "2026-12-17",
+  "readingMinutes": 10,
+  "level": "Beginner",
+  "toc": [
+    { "id": "big-picture", "label": "The big picture" },
+    { "id": "request-response", "label": "The request-response cycle" },
+    { "id": "mern-stack", "label": "Where MERN fits" },
+    { "id": "build-server", "label": "Build the server" },
+    { "id": "connect-client", "label": "Connect the client" },
+    { "id": "common-mistakes", "label": "Common mistakes" },
+    { "id": "try-it", "label": "Try it yourself" }
+  ]
+}
