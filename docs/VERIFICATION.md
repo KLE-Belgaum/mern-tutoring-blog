@@ -76,7 +76,7 @@ The temporary fixture was then removed. The final library contains only the requ
 ## Limitations and notes
 
 - Optional live MongoDB connectivity was not exercised; no MongoDB service or credentials were supplied. No database is required for the implemented features.
-- GitHub Actions configuration is included but has not been run on GitHub. Repository publishing and branch-protection settings are documented maintainer steps.
+- Automatic GitHub Actions client/server validation was removed at the maintainer's request. Tests, type-checks, and builds remain available as manual commands. Branch-protection rules were not changed.
 - Environment-example files could not be created because of organization content-exclusion policy. All required configuration is documented in the root README; defaults work without environment files.
 - Vite emits two non-fatal dependency comments about Zod's pure annotations. Builds and tests pass; no dependency code was modified or warnings hidden.
 - The integrated browser does not implement Playwright's browser-permission/cookie-management protocol calls. Browser verification used normal UI clicks and same-origin fetch instead. Clipboard copying succeeded.

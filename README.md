@@ -40,7 +40,7 @@ npm run dev
 - Lazy-loaded individual tutorials, code highlighting, copy buttons, reading progress, and table of contents.
 - A real API playground in the sample chapter, including request/loading/error states.
 - A modular, validated Express API with pagination and optional MongoDB.
-- Vitest, React Testing Library, Supertest, and GitHub Actions checks.
+- Vitest, React Testing Library, and Supertest for manual validation. Automatic GitHub Actions validation is disabled.
 
 ## How isolated contributions work
 
@@ -159,8 +159,7 @@ Generated dependency/build directories are intentionally omitted and ignored.
 |-- README.md
 |-- CONTRIBUTING.md
 |-- .github/
-|   |-- pull_request_template.md
-|   `-- workflows/ci.yml
+|   `-- pull_request_template.md
 |-- docs/
 |   `-- VERIFICATION.md
 |-- client/
@@ -255,4 +254,4 @@ git commit -m "chore: initialize MERN tutoring blog"
 gh repo create YOUR-REPOSITORY --private --source=. --remote=origin --push
 ```
 
-Choose the intended repository visibility before publishing. In GitHub settings, protect `main`, require pull requests, at least one reviewer, and both CI matrix checks. Students should not push directly to `main`. Assignment tracking belongs in tutor-managed GitHub issues, not a student-edited shared registry.
+Choose the intended repository visibility before publishing. In GitHub settings, protect `main`, require pull requests, and require at least one reviewer. Automatic client/server validation checks have been removed; run the tests, type-checks, and builds manually before merging. Students should not push directly to `main`. Assignment tracking belongs in tutor-managed GitHub issues, not a student-edited shared registry.
