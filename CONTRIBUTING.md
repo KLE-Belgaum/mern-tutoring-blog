@@ -1,5 +1,23 @@
 # Student contribution guide
 
+## Start here: create your feature branch
+
+Before editing, run these commands from the root of your cloned repository. This is the MCA-01 example; students assigned a different concept should use their own tutor-assigned branch name.
+
+```powershell
+# 1. Switch to main
+git switch main
+
+# 2. Pull latest changes
+git pull origin main
+
+# 3. Create and switch to feature branch
+git switch -c feature/mca-01-client-server-architecture-dns-and-http-re
+
+# 4. Verify current branch
+git branch --show-current
+```
+
 ## The isolation rule
 
 **One student. One assigned concept. One dedicated blog folder. One feature branch. One pull request to `main`.**
@@ -14,17 +32,16 @@ Do not change another chapter, shared components, routes, discovery code, packag
 
 There are 57 syllabus days. Confirm your assigned day and concept with your tutor. Do not invent or claim another student's assignment. Multiple concepts can share a day when explicitly assigned; slugs must be globally unique.
 
-## 1. Start from an up-to-date main
+## 1. Clone the repository if needed
 
 ```powershell
 git clone YOUR-REPOSITORY-URL
 Set-Location YOUR-REPOSITORY
-git switch main
-git pull --ff-only origin main
-git switch -c feat/day-02-your-concept
 ```
 
-Branch pattern: `feat/day-XX-short-kebab-case-concept`.
+After cloning, follow the four steps at the top before making changes. If you already cloned the repository, start with those steps directly.
+
+Use your tutor-assigned branch name when provided. Otherwise, use the default branch pattern: `feat/day-XX-short-kebab-case-concept`.
 
 - `feat/day-02-http-methods`
 - `feat/day-14-react-state`
@@ -175,7 +192,7 @@ git diff --check
 git add client\src\features\blogs\content\day-02\your-concept
 git diff --cached --stat
 git commit -m "feat: add day 02 your concept tutorial"
-git push -u origin feat/day-02-your-concept
+git push -u origin HEAD
 gh pr create --base main --title "Day 02: Your concept" --body-file .github\pull_request_template.md
 ```
 
